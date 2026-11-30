@@ -23,6 +23,7 @@ The data used in this app comes from the MongoDB sample dataset sample_mflix. I 
 
 ## Representative JSON document and an explanation of its structure
 
+```
 {
     "_id": {
         "$oid": "573a1390f29313caabcd446f"
@@ -35,6 +36,8 @@ The data used in this app comes from the MongoDB sample dataset sample_mflix. I 
     },
     "plot": "A greedy tycoon decides, on a whim, to corner the world market in wheat. This doubles the price of bread, forcing the grain's producers into charity lines and further into poverty. The film..."
 }
+```
+
 
 This exampple is an existing movie document from my MongoDB colelction. It includes the fields used by the app.
 
